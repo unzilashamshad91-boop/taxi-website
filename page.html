@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width>, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="about.html">
+    <link rel="stylesheet" href="service.html">
+     <link rel="stylesheet" href="faq.html">
+      <link rel="stylesheet" href="page.html">
+       <link rel="stylesheet" href="contact.html">
+          <link rel="stylesheet" href="blog.html">
+    </head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+.top-bar {
+    height: 50px;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4%;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.social-icons a {
+    color: rgb(117, 116, 116);
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.top-links {
+    display: flex;
+    gap: 22px;
+}
+
+.top-links a {
+    text-decoration: none;
+    color: #24344b;
+    font-size: 13px;
+}
+.middle-header {
+    height: 127px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 85px;
+    height: 56px;
+    background: #ffc400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 18px 0;
+    transform: skew(-18deg);
+}
+
+.logo span {
+    font-size: 35px;
+    font-weight: bold;
+    color: #111;
+    transform: skew(18deg);
+}
+
+.logo-text h2 {
+    font-size: 22px;
+    color: #111;
+}
+
+.logo-text p {
+    color: #999;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-icon {
+    font-size: 38px;
+    color: #777;
+}
+
+.info-text p {
+    font-size: 16px;
+    line-height: 22px;
+    color: #111;
+}
+
+.phone-number {
+    color: #ed292e !important;
+    font-size: 20px !important;
+    font-weight: bold;
+}
+.navbar {
+     position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #ffffff;
+    height: 64px;
+    display: flex;
+    align-items: stretch;
+    padding-left: 7%;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-links {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.nav-links a.active {
+    color: red;
+}
+
+.nav-links a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: red;
+}
+
+.book-btn {
+    width: 183px;
+    background: #e9272c;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media(max-width: 900px) {
+    .middle-header {
+        padding: 20px 4%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .header-info {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 0;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        padding: 18px 12px;
+    }
+
+    .book-btn {
+        height: 55px;
+        width: 100%;
+    }
+}
+
+@media(max-width: 600px) {
+    .top-bar {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .top-links {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .header-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logo-text h2 {
+        font-size: 18px;
+    }
+}
+#about {
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+      background: linear-gradient(rgba(39, 36, 36, 0.55), rgba(29, 27, 27, 0.55)),
+                url(taxi.jfif);
+     height: 60vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+   }
+   #about h5{
+    color: white;
+    font-weight: bold;
+    font-size: 50px;
+}
+#about p{
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+   }
+   .heading-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.heading-line span {
+    width: 115px;
+    height: 1px;
+    background-color: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+.main-container {
+    width: 1170px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: 750px 263px;
+    justify-content: space-between;
+    gap: 40px;
+}
+.booking-form h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.booking-form h3 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 28px;
+    margin-bottom: 40px;
+}
+
+.heading-line,
+.sidebar-line {
+    width: 130px;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #111 0px,
+        #111 35px,
+        transparent 35px,
+        transparent 42px,
+        #777 42px,
+        #777 130px
+    );
+    position: relative;
+}
+
+.heading-line::before,
+.sidebar-line::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    border-top: 3px dotted #111;
+    top: -3px;
+    left: 0;
+}
+.form-group label,
+.address-section label {
+    display: block;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 11px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    background: #fff;
+    color: #777;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+    .personal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 26px;
+}
+
+.personal-grid .empty {
+    min-height: 0;
+}
+
+.address-section {
+    margin-top: 27px;
+}
+
+.address-section textarea {
+    width: 359px;
+    height: 131px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    padding: 13px;
+    font-family: Arial;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.address-section textarea::placeholder,
+.trip-grid textarea::placeholder {
+    color: #999;
+}
+.booking-form .booking-title {
+    margin-top: 40px;
+    margin-bottom: 42px;
+}
+
+.two-column-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px 30px;
+}
+
+.time-fields {
+    display: flex;
+    gap: 30px;
+}
+
+.time-fields input {
+    width: 80px;
+}
+
+.time-fields select {
+    width: 80px;
+}
+.trip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px 30px;
+    margin-top: 30px;
+}
+
+.trip-grid textarea {
+    width: 100%;
+    height: 131px;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    font-family: Arial;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.invisible-label {
+    visibility: hidden;
+}
+.book-btn {
+    width: 233px;
+    height: 49px;
+    background: #df2d32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: #c82127;
+}
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 45px;
+    margin-bottom: 30px;
+}
+
+.terms input {
+    width: 13px;
+    height: 13px;
+    cursor: pointer;
+}
+
+.terms label {
+    font-size: 14px;
+    color: #222;
+}
+.sidebar {
+    width: 263px;
+}
+
+.search-box {
+    width: 100%;
+    height: 52px;
+    border: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    margin-bottom: 65px;
+}
+
+.search-box input {
+    width: 90%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.search-box span {
+    font-size: 23px;
+    color: #bbb;
+}
+
+.sidebar-section {
+    margin-bottom: 55px;
+}
+
+.sidebar-section h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sidebar-line {
+    margin-bottom: 28px;
+}
+.category-list {
+    list-style: none;
+}
+
+.category-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.category-list li span {
+    font-size: 8px;
+    color: #d22;
+}
+
+.category-list li b {
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f8f8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    font-weight: normal;
+    color: #777;
+}
+.recent-post {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 35px;
+    margin-bottom: 20px;
+}
+
+.recent-post h4 {
+    font-size: 12px;
+    line-height: 21px;
+    color: #222;
+}
+
+.recent-post p {
+    color: #c33;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+.recent-post img {
+    width: 69px;
+    height: 70px;
+    object-fit: cover;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tags span {
+    border: 1px solid #ddd;
+    padding: 11px 10px;
+    font-size: 10px;
+    color: #888;
+}
+.flickr-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.flickr-images img {
+    width: 100%;
+    height: 75px;
+    object-fit: cover;
+}
+.archive-list {
+    list-style: none;
+}
+
+.archive-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.archive-list li span {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+@media (max-width: 1200px) {
+    .main-container {
+        width: 95%;
+        grid-template-columns: minmax(0, 750px) 263px;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 850px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-form,
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 550px) {
+    .personal-grid,
+    .two-column-grid,
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-grid .empty {
+        display: none;
+    }
+
+    .address-section textarea {
+        width: 100%;
+    }
+
+    .time-fields {
+        gap: 10px;
+    }
+
+    .time-fields input,
+    .time-fields select {
+        width: 33.33%;
+    }
+
+    .terms {
+        align-items: flex-start;
+    }
+
+    .book-btn {
+        width: 100%;
+    }
+}
+
+
+#footer {
+    background-color: #191919;
+    color: white;
+    padding-top: 35px;
+}
+.subscribe {
+    border: 1px solid #444;
+    padding: 35px;
+}
+
+.subscribe h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.subscribe p {
+    font-size: 13px;
+    line-height: 25px;
+    margin-bottom: 30px;
+}
+
+.email-box {
+    display: flex;
+}
+
+.email-box input {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.email-box button {
+    width: 30%;
+    background-color: #f5b52e;
+    border: none;
+    color: #222;
+    font-size: 13px;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+#footer .social-icons a {
+    width: 34px;
+    height: 34px;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+#footer h5 {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+.footer-list {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-list li {
+    font-size: 13px;
+    margin-bottom: 35px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.footer-list li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    font-size: 20px;
+    top: -5px;
+}
+.about-text {
+    font-size: 13px;
+    line-height: 22px;
+    margin-bottom: 35px;
+}
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.contact i {
+    border: 1px solid white;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.contact p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 20px;
+}
+.footer-bottom {
+    background-color: #111;
+    padding: 25px 0;
+    margin-top: 45px;
+}
+
+.bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-content a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.bottom-content p {
+    font-size: 12px;
+    margin: 0;
+}
+@media (max-width: 767px) {
+
+    #footer .col-md-4 {
+        margin-bottom: 35px;
+    }
+
+    .bottom-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
+
+
+</style>
+<body>
+     <div class="top-bar">
+
+    <div class="social-icons">
+        <a href="https://www.facebook.com/">
+            <i class="fa-brands fa-facebook-f"></i></a>
+       <a href="https://pk.linkedin.com/"><i class="fa-brands fa-linkedin" style="color: rgb(36, 38, 37);"></i></a>
+        <a href="https://www.tumblr.com/">
+            <i class="fa-brands fa-tumblr"></i></a>
+        <a href="https://dribbble.com/tags/community-website">
+            <i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://x.com/?lang=en">
+            <i class="fa-brands fa-twitter"></i></a>
+    </div>
+
+    <div class="top-links">
+        <a href="#">Enquiry</a>
+        <a href="#">|</a>
+        <a href="#">Cancellation</a>
+        <a href="#">|</a>
+        <a href="#">Booking Status</a>
+        <a href="#">|</a>
+        <a href="#">Tariffs</a>
+    </div>
+
+</div>
+<div class="middle-header">
+<div class="logo-area">
+
+        <div class="logo">
+            <span>✦</span>
+        </div>
+
+        <div class="logo-text">
+            <h2>NATIONAL CAB</h2>
+            <p>Always there for you</p>
+        </div>
+
+    </div>
+
+    <div class="header-info">
+
+        <div class="info-box">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-text">
+                <p>A12 - Design Street,</p>
+                <p>Omaha, United States</p>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-text">
+                <p>CALL US ANY TIME:</p>
+                <p class="phone-number">+(01) 123 456 789</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<nav class="navbar">
+    <div class="nav-links">
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="service.html">OUR SERVICES</a>
+        <a href="blog.html">BLOG</a>
+        <a href="faq.html">FAQ</a>
+        <a href="page.html">PAGES</a>
+        <a href="contact.html">CONTACT US</a>
+    </div>
+
+    <a href="#" class="book-btn" style="margin-right: 50px;">BOOK FOR A RIDE</a>
+
+</nav>
+    <section id="about">
+<h5>Online Taxi Booking</h5>
+ <div class="heading-line">
+                <span></span>
+                </div>
+         <p>Home > Pages > Booking</p>       
+    </section>
+<div class="main-container">
+
+    <div class="booking-form">
+
+        <h2>BOOK YOUR TAXI ONLINE</h2>
+        <div class="heading-line"></div>
+        <h3>PERSONAL DETAILS</h3>
+
+        <div class="personal-grid">
+
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" placeholder="Enter Your Name Here">
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="text" placeholder="+(01) xxx - xxx - xx">
+            </div>
+
+            <div class="form-group">
+                <label>E-Mail</label>
+                <input type="email" placeholder="Your E-Mail">
+            </div>
+
+            <div class="form-group">
+                <label>State</label>
+                <select>
+                    <option>Select Your State</option>
+                    <option>Sindh</option>
+                    <option>Punjab</option>
+                    <option>Balochistan</option>
+                    <option>KPK</option>
+                </select>
+            </div>
+
+            <div class="form-group empty"></div>
+
+            <div class="form-group">
+                <label>City</label>
+                <select>
+                    <option>Select Your City</option>
+                    <option>Karachi</option>
+                    <option>Lahore</option>
+                    <option>Islamabad</option>
+                    <option>Hyderabad</option>
+                </select>
+            </div>
+
+            <div class="form-group empty"></div>
+
+            <div class="form-group">
+                <label>Zip Code</label>
+                <input type="text" placeholder="Your Postal Code">
+            </div>
+
+        </div>
+
+        <div class="address-section">
+            <label>Address</label>
+            <textarea placeholder="Your Address"></textarea>
+        </div>
+        <h3 class="booking-title">BOOKING DATAILS</h3>
+
+        <div class="two-column-grid">
+
+            <div class="form-group">
+                <label>Form</label>
+                <input type="text" placeholder="place, City">
+            </div>
+
+            <div class="form-group">
+                <label>To</label>
+                <input type="text" placeholder="place, City">
+            </div>
+
+            <div class="form-group">
+                <label>Taxi Type</label>
+                <select>
+                    <option>Select The Taxi Type</option>
+                    <option>Normal Taxi</option>
+                    <option>Luxury Taxi</option>
+                    <option>Mini Taxi</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Number Of Passengers</label>
+                <select>
+                    <option>Enter The Number of Passengers</option>
+                    <option>1 Passenger</option>
+                    <option>2 Passengers</option>
+                    <option>3 Passengers</option>
+                    <option>4 Passengers</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Pickup Date</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Pickup Time</label>
+
+                <div class="time-fields">
+                    <input type="number" min="1" max="12">
+                    <input type="number" min="0" max="59">
+                    <select>
+                        <option>AM</option>
+                        <option>PM</option>
+                    </select>
+                </div>
+            </div>
+
+        </div>
+        <div class="trip-grid">
+
+            <div class="form-group">
+                <label>Pickup Address</label>
+                <textarea placeholder="Start Place Address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Drop Address</label>
+                <textarea placeholder="End Place Address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Payment Method</label>
+                <select>
+                    <option>Select Your payment Method</option>
+                    <option>Cash</option>
+                    <option>Credit Card</option>
+                    <option>Online Payment</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label class="invisible-label">Book</label>
+                <button type="submit" class="book-btn">
+                    BOOK YOUR TRIP
+                </button>
+            </div>
+
+        </div>
+        <div class="terms">
+            <input type="checkbox" id="terms">
+            <label for="terms">
+                I understand and agree with the Terms of Service
+                and Cancellation / Refund policy
+            </label>
+        </div>
+
+    </div>
+    <aside class="sidebar">
+        <div class="search-box">
+            <input type="text" placeholder="SEARCH">
+            <span>⌕</span>
+        </div>
+        <div class="sidebar-section">
+            <h3>CATEGORIES</h3>
+            <div class="sidebar-line"></div>
+
+            <ul class="category-list">
+                <li><span>◼</span> Taxi <b>09</b></li>
+                <li><span>◼</span> Party Contract <b>52</b></li>
+                <li><span>◼</span> Interstate Tour <b>36</b></li>
+                <li><span>◼</span> Reservation <b>78</b></li>
+                <li><span>◼</span> Cab <b>66</b></li>
+                <li><span>◼</span> Luxury Car <b>15</b></li>
+            </ul>
+        </div>
+        <div class="sidebar-section">
+            <h3>RECENT POST</h3>
+            <div class="sidebar-line"></div>
+
+            <div class="recent-post">
+                <div>
+                    <h4>POOR MOUNTAINEER<br>
+                    BARELY KEPT HIS FAMILY</h4>
+                    <p>July 07, 2015</p>
+                </div>
+                <img src="taxi1.jpg" alt="Taxi">
+            </div>
+
+            <div class="recent-post">
+                <div>
+                    <h4>CARD ATTACHED WOULD<br>
+                    SAY THANK YOU FOR<br>
+                    BEING</h4>
+                    <p>July 07, 2015</p>
+                </div>
+                <img src="taxi2.jpg" alt="Taxi">
+            </div>
+
+            <div class="recent-post">
+                <div>
+                    <h4>TELL ME HOW TO GET<br>
+                    HOW TO GET TO SESAME<br>
+                    STREET</h4>
+                    <p>July 07, 2015</p>
+                </div>
+                <img src="taxi3.jpg" alt="Taxi">
+            </div>
+        </div>
+        <div class="sidebar-section">
+            <h3>POPULAR TAGS</h3>
+            <div class="sidebar-line"></div>
+
+            <div class="tags">
+                <span>AMAZING</span>
+                <span>ENVATO</span>
+                <span>THEMES</span>
+                <span>CLEAN</span>
+                <span>RESPONSIVENESS</span>
+                <span>SEO</span>
+                <span>MOBILE</span>
+                <span>IOS</span>
+                <span>FLAT</span>
+                <span>DESIGN</span>
+            </div>
+        </div>
+        <div class="sidebar-section">
+            <h3>FLICKR STREAM</h3>
+            <div class="sidebar-line"></div>
+
+            <div class="flickr-images">
+                <img src="taxi1.jpg" alt="Taxi">
+                <img src="taxi2.jpg" alt="Taxi">
+                <img src="taxi3.jpg" alt="Taxi">
+                <img src="taxi1.jpg" alt="Taxi">
+                <img src="taxi2.jpg" alt="Taxi">
+                <img src="taxi3.jpg" alt="Taxi">
+            </div>
+        </div>
+        <div class="sidebar-section">
+            <h3>ARCHIVES</h3>
+            <div class="sidebar-line"></div>
+
+            <ul class="archive-list">
+                <li><span>11</span> March 2015</li>
+                <li><span>36</span> January 2015</li>
+                <li><span>18</span> December 2015</li>
+            </ul>
+        </div>
+
+    </aside>
+
+</div>
+
+    <footer id="footer">
+
+    <div class="container">
+        <div class="row">
+
+         
+            <div class="col-md-4">
+
+                <div class="subscribe">
+                    <h4>SUBSCRIBE TO MAIL!</h4>
+
+                    <p>
+                        Get our Daily email newsletter with Special
+                        Services, Updates, Offers and more
+                    </p>
+
+                    <div class="email-box">
+                        <input type="email" id="email"
+                        placeholder="EMAIL ADDRESS">
+
+                        <button onclick="subscribe()">
+                            SIGNUP
+                        </button>
+                    </div>
+                </div>
+
+                <div class="social-icons">
+                     <a href="https://www.facebook.com/">
+            <i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.tumblr.com/">
+            <i class="fa-brands fa-tumblr"></i></a>
+        <a href="https://dribbble.com/tags/community-website">
+            <i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://x.com/?lang=en">
+            <i class="fa-brands fa-twitter"></i></a>
+                     <a href="https://pk.linkedin.com/"><i class="fa-brands fa-linkedin" style="color: rgb(36, 38, 37);"></i></a>
+                   
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5>WE GLAD TO OFFER</h5>
+
+                <ul class="footer-list">
+                    <li>24 / 7 Taxi Service To Any Where Around The City</li>
+                    <li>Sending Taxi Booking Alert By SMS</li>
+                    <li>GPS Tracking System For Location Guessing</li>
+                    <li>Instant Printed Bills In Car On Departure</li>
+                    <li>Magazine And News Papers For Reading On Ride</li>
+                    <li>Credit And Debit Card Payment Available</li>
+                </ul>
+
+            </div>
+  <div class="col-md-4">
+
+                <h5>ABOUT US</h5>
+
+                <p class="about-text">
+                    Hello we are Comre. We are here to provide you
+                    the best offers through our coupons. Hello we are
+                    here to provide you coupons.
+                </p>
+
+                <div class="contact">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>
+                        <b>A12 - Design Street,</b><br>
+                        Omaha, United States
+                    </p>
+                </div>
+
+                <div class="contact">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <p>
+                        <b>Customer Support :</b><br>
+                        +124 45 76 678
+                    </p>
+                </div>
+
+                <div class="contact">
+                    <i class="fa-regular fa-envelope"></i>
+                    <p>
+                        <b>Email :</b><br>
+                        mail@NationalCab.com
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+   
+    <div class="footer-bottom">
+
+        <div class="container">
+            <div class="bottom-content">
+
+                <div>
+                    <a href="#">FAQ</a> |
+                    <a href="#">NEWS</a> |
+                    <a href="#">CLIENT SUPPORT</a>
+                </div>
+
+                <p>
+                    COPYRIGHTS © 2015 NATIONAL CAB.
+                    ALL RIGHTS RESERVED
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+</body>
+</html>
